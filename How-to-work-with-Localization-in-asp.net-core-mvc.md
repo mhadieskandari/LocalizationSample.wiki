@@ -39,9 +39,7 @@ you must be create a directory in root of project . in this case i create direct
 
 //this name is that path you config in startup.cs
  
-/Resources/
-Controllers.HomeController.en-US.resx
-
-Controllers.HomeController.fa-IR.resx
+/Resources/Controllers.HomeController.en-US.resx
+/Resources/Controllers.HomeController.fa-IR.resx
 
 in this case you must be create resource for every controller for every Culture you want.
